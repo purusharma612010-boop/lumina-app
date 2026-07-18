@@ -22,6 +22,7 @@
       },
       "package": "com.lumina.app"
     },
+    "owner": "songoku612010s-team",
     "extra": {
       "eas": {
         "projectId": "c982145a-aaea-4bdc-99da-48634e67a25d"
